@@ -133,19 +133,3 @@ document.querySelectorAll(".projectCard,.skillItem,.stats .glass").forEach(c=>{
 });
 
 
-/*const downloadBtn = document.getElementById("cvDown");
-
-downloadBtn.addEventListener("click", function () {
-
-    const link = document.createElement("a");
-
-    link.href = "asept/files/kalhara-nonis.pdf";
-    link.download = "kalhara-nonis.pdf";
-
-    document.body.appendChild(link);
-
-    link.click();
-
-    document.body.removeChild(link);
-
-});*/
