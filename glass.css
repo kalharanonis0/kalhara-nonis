@@ -1,0 +1,32 @@
+.glass{
+    position:relative;
+    overflow:hidden;
+    border-radius:8px;
+    background:rgba(255,255,255,.07);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(205,92,31,.35);
+    box-shadow:0 8px 32px rgba(0,0,0,.35);
+    transition:border-color .3s ease,transform .3s ease;
+}
+.glass::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    opacity:0;
+    transition:opacity .3s ease;
+    background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,183,0,.16),transparent 70%);
+}
+.glass:hover{
+    border-color:#ffb700;
+    transform:translateY(-4px);
+}
+.glass:hover::before{
+    opacity:1;
+}
+.glass h3,.glass h4{
+    margin:0;
+    font-weight:normal;
+}
+
