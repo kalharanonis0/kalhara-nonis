@@ -59,9 +59,9 @@ Personal-Portfolio/
 ## 🔗 Connect With Me
 
 - **GitHub:** [github.com/kalharanonis0](https://github.com/kalharanonis0)
-- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_LINK)
-- **Portfolio:** [Visit My Website](YOUR_PORTFOLIO_LINK)
-- **Email:** kalhara.nonis.0@gmail.com
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/kalhara-nonis/)
+- **Portfolio:** [Visit My Website]([YOUR_PORTFOLIO_LINK](https://kalharanonis0.github.io/kalhara-nonis/))
+
 
 ---
 
