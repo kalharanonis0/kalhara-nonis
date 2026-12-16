@@ -137,7 +137,7 @@ downloadBtn.addEventListener("click", function () {
 
     const link = document.createElement("a");
 
-    link.href = "files/kalhara-nonis.pdf";
+    link.href = "asept/files/kalhara-nonis.pdf";
     link.download = "kalhara-nonis.pdf";
 
     document.body.appendChild(link);
