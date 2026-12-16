@@ -131,3 +131,19 @@ document.querySelectorAll(".projectCard,.skillItem,.stats .glass").forEach(c=>{
     c.addEventListener("mouseleave",()=>{c.style.transform="";});
     setTimeout(()=>{c.style.transitionDelay="";},2500);
 });
+const downloadBtn = document.getElementById("cvDown");
+
+downloadBtn.addEventListener("click", function () {
+
+    const link = document.createElement("a");
+
+    link.href = "files/kalhara-nonis.pdf";
+    link.download = "kalhara-nonis.pdf";
+
+    document.body.appendChild(link);
+
+    link.click();
+
+    document.body.removeChild(link);
+
+});
