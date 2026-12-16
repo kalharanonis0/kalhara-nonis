@@ -3,6 +3,7 @@
 Welcome to my personal portfolio! 🚀
 
 This website showcases my technical skills, projects, educational background, and interests in the IT industry.
+
 ![Home](asept/images/Preview.png)
 ### 🚀 Built With
 - HTML5
