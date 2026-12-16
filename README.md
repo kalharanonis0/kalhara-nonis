@@ -1,4 +1,3 @@
 # kalhara-nonis
 My portfolio
-
- ![Home](kalhara-nonis/asept/images/Preview.png)
+![Home](asept/images/Preview.png)
