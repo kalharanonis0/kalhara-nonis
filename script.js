@@ -131,7 +131,9 @@ document.querySelectorAll(".projectCard,.skillItem,.stats .glass").forEach(c=>{
     c.addEventListener("mouseleave",()=>{c.style.transform="";});
     setTimeout(()=>{c.style.transitionDelay="";},2500);
 });
-const downloadBtn = document.getElementById("cvDown");
+
+
+/*const downloadBtn = document.getElementById("cvDown");
 
 downloadBtn.addEventListener("click", function () {
 
@@ -146,4 +148,4 @@ downloadBtn.addEventListener("click", function () {
 
     document.body.removeChild(link);
 
-});
+});*/
