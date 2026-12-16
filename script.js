@@ -118,7 +118,7 @@ document.getElementById("sendBtn").addEventListener("click",()=>{
     const m=document.getElementById("cMail").value.trim();
     const t=document.getElementById("cMsg").value.trim();
     if(!n||!m||!t){ alert("Please fill in your name, email and message."); return; }
-    location.href="mailto:you@example.com?subject="+encodeURIComponent("Portfolio message from "+n)+
+    location.href="mailto:kalhara.nonis.0@gmail.com?subject="+encodeURIComponent("Portfolio message from "+n)+
         "&body="+encodeURIComponent(t+"\n\n"+m);
 });
 
