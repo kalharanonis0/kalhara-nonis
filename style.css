@@ -22,7 +22,7 @@ body{
     -webkit-backdrop-filter:blur(24px) saturate(170%);
 }
 
-/*home------------------------------------------*/
+/*home-----------------------------------------------------------------------------------------------------------------------*/
 #Home{
     width: 100%;
     height: 100vh;
@@ -45,7 +45,7 @@ body{
       radial-gradient(380px 380px at 42% 6%,rgba(255,183,0,.22),transparent 70%);
 }
 
-/* photo circle */
+
 #imgBox{
     --c:530px;
     position: relative;
@@ -98,7 +98,7 @@ body{
     transform:scale(1.1) rotate(360deg);
 }}
 
-/* hero text */
+
 #homeContentText{
     position: absolute;
     z-index: 2;
@@ -134,7 +134,7 @@ body{
     color: #CD5C1F;
 }
 
-/* buttons */
+
 #homeContentBtn{
     position: absolute;
     top:180px;
@@ -179,7 +179,7 @@ body{
     border-color:#ffb700;
 }
 
-/* stat box + skill strip */
+
 #statasBox1{
     width: 160px;
     height: 100px;
@@ -231,7 +231,7 @@ body{
     display:none;
 }
 
-/*home responsive------------------------------------------*/
+
 @media (max-width: 1500px) {
     #homeContentText{
         left: 100px;
@@ -244,7 +244,7 @@ body{
 }
 @media (max-width: 968px) {
 
-/*navigation*/
+/*navigation --------------------------------------------------------------------------*/
     #linkList{
         visibility: hidden;
         background: rgba(255, 255, 255, 0.08);
@@ -288,7 +288,7 @@ body{
         display: block;
     }
 
-/*home*/
+
     #imgBox{
         --c:480px;
         width: 480px;
@@ -386,57 +386,7 @@ body{
     transform:translateY(-4px);
 }
 
-/* glass cards */
 
-.glass{
-    position:relative;
-    overflow:hidden;
-    border-radius:20px;
-    background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 60%);
-    backdrop-filter:blur(24px) saturate(170%);
-    -webkit-backdrop-filter:blur(24px) saturate(170%);
-    border:1px solid rgba(255,255,255,.14);
-    border-top-color:rgba(255,255,255,.38);
-    border-left-color:rgba(255,255,255,.26);
-    box-shadow:0 24px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 36px rgba(255,255,255,.04);
-    transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease;
-}
-.glass::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    pointer-events:none;
-    opacity:0;
-    transition:opacity .3s ease;
-    background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,183,0,.16),transparent 70%);
-}
-.glass::after{
-    content:"";
-    position:absolute;
-    top:0;
-    left:-70%;
-    width:45%;
-    height:100%;
-    pointer-events:none;
-    background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);
-    transform:skewX(-20deg);
-    transition:left .9s ease;
-}
-.glass:hover{
-    border-color:rgba(255,183,0,.7);
-    transform:translateY(-4px);
-    box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 40px rgba(205,92,31,.28),inset 0 1px 0 rgba(255,255,255,.35);
-}
-.glass:hover::before{
-    opacity:1;
-}
-.glass:hover::after{
-    left:130%;
-}
-.glass h3,.glass h4{
-    margin:0;
-    font-weight:normal;
-}
 
 /* about -------------------------------------------------------------------------------------------------------------------------*/
 .aboutGrid{
