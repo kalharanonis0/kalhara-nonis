@@ -42,19 +42,6 @@ I am passionate about exploring new technologies, developing practical solutions
 - Linux & System Administration
 - Software Development
 
-## 📂 Project Structure
-
-```text
-Personal-Portfolio/
-│
-├── index.html
-├── style2.css
-├── menu.css
-├── script.js
-│
-└── asept/
-    └── images/
-```
 
 ## 🔗 Connect With Me
 
