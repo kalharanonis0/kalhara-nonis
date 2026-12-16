@@ -1,3 +1,3 @@
 # kalhara-nonis
-My portfolio
- ![Home](InvenTrack/screenshots/Preview.png)
+My portfolio<br>
+ ![Home](kalhara-nonis/asept/images/Preview.png)
