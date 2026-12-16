@@ -288,90 +288,44 @@ body{
         display: block;
     }
 
-/*home: stacked layout (photo, then text, buttons, stats)*/
-    #Home{
-        height:auto;
-        min-height:100vh;
-        min-height:100svh;
-        display:flex;
-        flex-direction:column;
-        align-items:center;
-        box-sizing:border-box;
-        padding:110px 24px 56px;
-    }
+/*home*/
     #imgBox{
-        --c:320px;
-        order:-1;
-        flex:none;
-        top:0;
-        left:0;
-        width:320px;
-        height:420px;
-        margin-bottom:44px;
+        --c:480px;
+        width: 480px;
+        height: 630px;
     }
     #imgBox img{
-        height:420px;
+        height: 630px;
     }
     #homeContentText{
-        position:relative;
-        top:0;
-        left:0;
-        width:100%;
-        max-width:560px;
-        display:flex;
-        flex-direction:column;
-        align-items:center;
-        text-align:center;
-    }
-    #homeContentText .status{
-        position:static;
-        margin-bottom:20px;
-    }
-    #homeContentText h2{
-        font-size:clamp(34px,10vw,46px);
-    }
-    #homeContentText #typing{
-        font-size:clamp(32px,9vw,52px);
-        line-height:1.15;
-        min-height:1.15em;
-    }
-    #homeContentText #typing::after{
-        margin-left:8px;
-    }
-    #homeContentBtn{
-        position:static;
-        flex-wrap:wrap;
-        justify-content:center;
-        margin-top:24px;
-    }
-    #statasBox1{
-        position:relative;
-        top:auto;
-        margin-top:28px;
+        left: 50px;
     }
     #statusSroleBar{
-        position:relative;
-        top:auto;
-        width:100%;
-        box-sizing:border-box;
-        margin-top:20px;
+        width: 450px;
     }
     .chip{
         display:none;
     }
 }
-@media (max-width: 680px) {
-    #Home{
-        padding:96px 20px 48px;
-    }
+@media (max-width: 706px) {
     #imgBox{
-        --c:260px;
-        width:260px;
-        height:340px;
-        margin-bottom:36px;
+        --c:430px;
+        width: 430px;
+        height: 580px;
     }
     #imgBox img{
-        height:340px;
+        height: 580px;
+    }
+}
+@media (max-width: 680px) {
+    #homeContentBtn{
+        top: 250px;
+    }
+    #statasBox1{
+        top: 320px;
+    }
+    #statusSroleBar{
+        top: 450px;
     }
 }
 
