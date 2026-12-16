@@ -47,7 +47,7 @@ I am passionate about exploring new technologies, developing practical solutions
 
 - **GitHub:** [github.com/kalharanonis0](https://github.com/kalharanonis0)
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/kalhara-nonis/)
-- **Portfolio:** [Visit My Website]([YOUR_PORTFOLIO_LINK](https://kalharanonis0.github.io/kalhara-nonis/))
+- **Portfolio:** [Visit My Website](https://kalharanonis0.github.io/kalhara-nonis/)
 
 
 ---
