@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kalharanonis0.github.io/kalhara-nonis/sitemap.xml
