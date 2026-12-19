@@ -78,15 +78,20 @@ function typeEffect(){
 
 typeEffect();
 
-/* extra sections */
+
 document.getElementById("aboutBtn").addEventListener("click",()=>{
     document.getElementById("AboutMe").scrollIntoView({behavior:"smooth"});
 });
+
+document.getElementById("status").addEventListener("click",()=>{
+    document.getElementById("Project").scrollIntoView({behavior:"smooth"});
+});
+
 document.querySelectorAll("#nav-links a").forEach(a=>a.addEventListener("click",()=>{
     setMenu(false);
 }));
 
-// reveal on scroll (staggered inside a grid) and count-up numbers
+
 function countUp(el){
     const end=+el.dataset.count, suf=el.dataset.suf||"", t0=performance.now();
     (function step(t){
@@ -105,21 +110,21 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{
 }),{threshold:0.2});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 
-// cursor spotlight on glass cards
+
 document.querySelectorAll(".glass").forEach(g=>g.addEventListener("mousemove",e=>{
     const r=g.getBoundingClientRect();
     g.style.setProperty("--mx",(e.clientX-r.left)+"px");
     g.style.setProperty("--my",(e.clientY-r.top)+"px");
 }));
 
-// highlight the nav link of the section in view
+
 const links=[...document.querySelectorAll("#nav-links a")];
 const spy=new IntersectionObserver(es=>es.forEach(e=>{
     if(e.isIntersecting) links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id));
 }),{rootMargin:"-45% 0px -45% 0px"});
 document.querySelectorAll("section.sec").forEach(s=>spy.observe(s));
 
-// contact form: opens the visitor's mail app
+
 document.getElementById("sendBtn").addEventListener("click",()=>{
     const n=document.getElementById("cName").value.trim();
     const m=document.getElementById("cMail").value.trim();
@@ -129,7 +134,7 @@ document.getElementById("sendBtn").addEventListener("click",()=>{
         "&body="+encodeURIComponent(t+"\n\n"+m);
 });
 
-// 3D tilt on cards, and clear the stagger delay once revealed so hover stays snappy
+
 document.querySelectorAll(".projectCard,.skillItem,.stats .glass").forEach(c=>{
     c.addEventListener("mousemove",e=>{
         const r=c.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
