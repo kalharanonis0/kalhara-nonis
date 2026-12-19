@@ -83,7 +83,7 @@ document.getElementById("aboutBtn").addEventListener("click",()=>{
     document.getElementById("AboutMe").scrollIntoView({behavior:"smooth"});
 });
 
-document.getElementById("status").addEventListener("click",()=>{
+document.getElementById("Projectlink").addEventListener("click",()=>{
     document.getElementById("Project").scrollIntoView({behavior:"smooth"});
 });
 
