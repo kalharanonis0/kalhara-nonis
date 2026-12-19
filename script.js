@@ -2,6 +2,13 @@
 var windowWidth;
 window.addEventListener("load",()=>{
     windowWidth = window.innerWidth;
+
+    if(windowWidth>968){
+        setMenu(false);
+        imgBox.style.transform = "translateX(0)";
+    }else{
+        imgBox.style.transform = "translateX(-100px)";
+    }
     
 });
 const imgBox=document.getElementById("imgBox");
