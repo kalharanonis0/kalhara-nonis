@@ -83,9 +83,7 @@ document.getElementById("aboutBtn").addEventListener("click",()=>{
     document.getElementById("AboutMe").scrollIntoView({behavior:"smooth"});
 });
 
-document.getElementById("Projectlink").addEventListener("click",()=>{
-    document.getElementById("Project").scrollIntoView({behavior:"smooth"});
-});
+
 
 document.querySelectorAll("#nav-links a").forEach(a=>a.addEventListener("click",()=>{
     setMenu(false);
